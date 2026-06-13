@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Premium White & Gold Spectrum Mapping */
+  --color-brand-purple: #C59B27; /* Rich Antique Gold */
+  --color-brand-cyan: #E5C368;   /* Soft Champagne Gold */
+  --color-brand-orange: #9C7A1E; /* Deep Burnished Gold */
+  --color-brand-blue: #D4AF37;   /* Classic Bright Gold */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF9F5; /* Warm Luxury Alabaster White background */
+  color: #2D2A26;            /* Deep Stone charcoal for ultra-readable text */
+  overflow-x: hidden;
+}
+
+/* Custom gold glow shapes */
+.glow-shape {
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.12;
+  mix-blend-mode: multiply;
+}
+
+/* Custom scrollbar matching Gold-White palette */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F2EB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8D2C4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BFA054;
+}
+

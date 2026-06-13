@@ -1,0 +1,6 @@
+{
+  "name": "Kidrove",
+  "description": "AI & Robotics Summer Workshop for kids aged 8-14 to build, code, and create the future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
